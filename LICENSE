@@ -1,0 +1,27 @@
+Art001 Proprietary License
+
+Copyright (c) 2026 Art001. All rights reserved.
+
+This software, its source code, its documentation, and the accompanying
+release packages (the "Software") are proprietary and confidential. No
+permission is granted to copy, modify, merge, publish, distribute,
+sublicense, sell, or create derivative works from the Software, in whole or
+in part, without prior written permission from the copyright holder.
+
+Exception 1 — infinite-canvas fork. The canvas application under
+`apps/canvas` is a fork of basketikun/infinite-canvas and is distributed
+under the MIT License. The upstream license text is preserved in
+`apps/canvas/LICENSE`; attribution is in `NOTICE.md`.
+
+Exception 2 — third-party components. npm dependencies and the bundled Node
+runtime remain under their own licenses. Their notices and license texts
+are in `THIRD_PARTY_NOTICES.md` and the `licenses/` directory of the release
+packages.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF,
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
