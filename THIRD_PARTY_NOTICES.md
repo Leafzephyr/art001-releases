@@ -229,6 +229,7 @@ remain under their own licenses. The full texts are in `licenses/`.
 | @types/prop-types | 15.7.15 | MIT | licenses/types_prop-types@15.7.15/LICENSE |
 | @types/react-dom | 19.1.9 | MIT | licenses/types_react-dom@19.1.9/LICENSE |
 | @types/react | 19.1.12 | MIT | licenses/types_react@19.1.12/LICENSE |
+| @types/react | 19.3.0 | MIT | licenses/types_react@19.3.0/LICENSE |
 | @types/unist | 2.0.11 | MIT | licenses/types_unist@2.0.11/LICENSE |
 | @types/unist | 3.0.3 | MIT | licenses/types_unist@3.0.3/LICENSE |
 | @types/validate-npm-package-name | 4.0.2 | MIT | licenses/types_validate-npm-package-name@4.0.2/LICENSE |
